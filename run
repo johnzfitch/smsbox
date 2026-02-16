@@ -1,0 +1,4 @@
+#!/bin/bash
+# Quick runner for smsbox
+cd "$(dirname "$0")"
+exec uv run python smsbox.py "$@"
